@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil, Python developer</title>
+<meta name="description" content="Portfolio of Nikhil, a Python developer in India building data pipelines, APIs and LLM apps that check their own output.">
+<meta property="og:title" content="Nikhil, Python developer">
+<meta property="og:description" content="Data pipelines, APIs and LLM apps that check their own output.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2328267a'/%3E%3Cpath d='M9 24V8l14 16V8' fill='none' stroke='%23f7d3da' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{--ink:#28267a;--pink:#f7d3da;--yellow:#f9e99a;--paper:#fff;--red:#b3141f;--rule:#28267a40}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 "Anek Latin",system-ui,sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3,p,ul,dl,figure{margin:0}
+h1,h2{font-stretch:80%;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.9rem,7vw,5.25rem);line-height:.98}
+h2{font-size:clamp(2.1rem,4.4vw,3.25rem);line-height:1.02}
+h3{font-size:1.125rem;font-weight:700}
+.hero{background:var(--pink)}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.5rem 0;font-weight:600}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3.5rem;align-items:center;padding:3rem 0 5rem}
+.hero p{margin-top:1.5rem;max-width:32rem;font-size:1.25rem}
+.bill{background:var(--paper);padding:1.5rem;border:2px solid var(--ink)}
+.bill h2{font-size:1.5rem;letter-spacing:0}
+.bill p{margin:.35rem 0 1rem;font-size:1rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.bill th,.bill td{padding:.4rem .5rem;border-bottom:1px solid var(--rule);text-align:right;font-size:1rem}
+.bill th:first-child,.bill td:first-child{text-align:left;padding-left:0}
+.bill th{font-weight:600}
+.bill td:first-child{font-weight:400}
+.bill input{width:5.5rem;padding:.3rem .4rem;font:inherit;color:inherit;text-align:right;background:#fff;border:1px solid var(--ink);border-radius:0;appearance:textfield;-moz-appearance:textfield}
+.bill input::-webkit-inner-spin-button{display:none}
+.bill tr.bad td,.bill tr.bad th{color:var(--red);font-weight:700}
+.bill tr.bad input{border-color:var(--red)}
+.bill output{display:block;margin-top:1rem;font-weight:700;font-size:1.2rem;line-height:1.35;min-height:2.7em}
+.bill output.bad{color:var(--red)}
+.project{padding:5rem 0}
+.project.yellow{background:var(--yellow)}
+.project.pink{background:var(--pink)}
+.project .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:3.5rem;align-items:start}
+.project p,.project ul{margin-top:1.1rem;max-width:38rem}
+.project ul{padding-left:1.2rem}
+.project li+li{margin-top:.4rem}
+.lead{font-size:1.3rem;line-height:1.45}
+.links{font-weight:700}
+figure img{display:block;width:100%;height:30rem;object-fit:cover;object-position:top;border:2px solid var(--ink);background:#fff}
+figcaption{margin-top:.6rem;font-size:1rem}
+.skills{padding:5rem 0}
+.skills dl{margin-top:2rem}
+.skills dl div{display:grid;grid-template-columns:14rem 1fr;gap:1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+.skills dt{font-weight:700}
+.skills dd{margin:0}
+footer{background:var(--ink);color:#fff;padding:4rem 0}
+footer p{margin-top:1rem;max-width:38rem}
+@media(max-width:56rem){
+.hero-grid,.project .wrap{grid-template-columns:minmax(0,1fr);gap:2.5rem}
+.hero-grid{padding:1.5rem 0 3.5rem}
+.project,.skills{padding:3.5rem 0}
+figure img{height:24rem}
+}
+@media(max-width:34rem){
+.wrap{padding:0 1.1rem}
+.bill{padding:1rem}
+.bill th,.bill td{padding:.4rem .25rem}
+.bill input{width:4.6rem}
+.skills dl div{grid-template-columns:1fr;gap:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div class="top"><span>Nikhil, Python developer</span><nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="https://github.com/nikhil8v">GitHub</a><a href="https://www.linkedin.com/in/nikhilv8/">LinkedIn</a></nav></div>
+<div class="hero-grid">
+<div>
+<h1>I build software that checks its own work.</h1>
+<p>I write Python applications around data, APIs and language models. When the data or the model might be wrong, my code catches it, shows the evidence, or asks a person.</p>
+<p>I am looking for an entry-level developer role in backend, data or applied AI, in India.</p>
+</div>
+<section class="bill" aria-labelledby="bill-title">
+<h2 id="bill-title">Try it: check this bill</h2>
+<p>Change a billed price to see what the check reports. This is a made-up bill from my invoice checker.</p>
+<table>
+<thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Ordered ₹</th><th scope="col">Billed ₹</th></tr></thead>
+<tbody>
+<tr data-qty="66" data-price="22"><td>Table salt 1 kg</td><td>66</td><td>22.00</td><td><input type="number" min="0" step="0.5" value="24.00" aria-label="Billed price of table salt"></td></tr>
+<tr data-qty="72" data-price="142"><td>Toor dal 1 kg</td><td>72</td><td>142.00</td><td><input type="number" min="0" step="0.5" value="142.00" aria-label="Billed price of toor dal"></td></tr>
+<tr data-qty="30" data-price="228"><td>Sugar 5 kg</td><td>30</td><td>228.00</td><td><input type="number" min="0" step="0.5" value="228.00" aria-label="Billed price of sugar"></td></tr>
+</tbody>
+</table>
+<output id="verdict" class="bad" aria-live="polite">Send to a person. Table salt is billed above the order, an extra ₹132.00.</output>
+</section>
+</div>
+</div>
+</header>
+<main id="projects">
+<article class="project">
+<div class="wrap">
+<div>
+<h2>Invoice checker</h2>
+<p class="lead">Compares a supplier's GST invoice with what a small shop ordered, and sends anything doubtful to a person.</p>
+<ul>
+<li>The language model only copies what is printed. Eleven checks in plain Python do every comparison.</li>
+<li>PostgreSQL holds the data, the job queue and an audit log that refuses edits.</li>
+<li>203 automated tests run against saved model responses.</li>
+</ul>
+<p><strong>What I don't know yet:</strong> how it does on real invoices. All samples are synthetic, and 60 test invoices are still to be scored.</p>
+<p>Python, FastAPI, PostgreSQL, Streamlit, Gemini API, Docker</p>
+<p class="links"><a href="https://github.com/nikhil8v/invoice-checker">Invoice checker on GitHub</a></p>
+</div>
+<figure><img loading="lazy" src="https://raw.githubusercontent.com/nikhil8v/invoice-checker/main/docs/images/overcharge-review.png" alt="Review page showing an invoice beside its order, with table salt flagged for a higher price"><figcaption>The page a person sees when a price doesn't match.</figcaption></figure>
+</div>
+</article>
+<article class="project yellow">
+<div class="wrap">
+<div>
+<h2>Policy document assistant</h2>
+<p class="lead">Answers questions about Indian government insurance and pension schemes, with the page and quote behind every answer.</p>
+<ul>
+<li>Code confirms that each quote is really in the document. If it isn't, the answer is not shown.</li>
+<li>It refuses when the documents don't cover a question.</li>
+<li>Vector search and word search both run in PostgreSQL, then their results are merged.</li>
+</ul>
+<p><strong>What I don't know yet:</strong> its accuracy on the 50 test questions kept aside for scoring.</p>
+<p>Python, FastAPI, PostgreSQL with pgvector, Streamlit, Gemini API, Docker</p>
+<p class="links"><a href="https://github.com/nikhil8v/policy_document_assistant">Policy document assistant on GitHub</a></p>
+</div>
+<figure><img loading="lazy" src="https://raw.githubusercontent.com/nikhil8v/policy_document_assistant/main/docs/images/answer.png" alt="An answer about a pension contribution, with the source document, page number and quote"><figcaption>An answer with its source page and quote.</figcaption></figure>
+</div>
+</article>
+<article class="project">
+<div class="wrap">
+<div>
+<h2>GitHub tech trends</h2>
+<p class="lead">A data pipeline and dashboard that show which languages and developer tools are gaining GitHub stars fastest.</p>
+<ul>
+<li>One local run loaded 771,683 rows of star history from 1,923 repositories.</li>
+<li>Bad data is never published. If a check fails, the previous results stay in place.</li>
+<li>Running it twice creates no duplicates.</li>
+</ul>
+<p><strong>What I don't know yet:</strong> its cost and speed on Google Cloud. That version is written and validated, but not deployed.</p>
+<p>Python, SQL, DuckDB, Streamlit, Terraform, GitHub Actions</p>
+<p class="links"><a href="https://github.com/nikhil8v/TechTrends">GitHub tech trends on GitHub</a></p>
+</div>
+<figure><img loading="lazy" src="https://raw.githubusercontent.com/nikhil8v/TechTrends/main/docs/dashboard.png" alt="Dashboard ranking programming languages by momentum, with a chart of daily stars"><figcaption>Languages ranked by momentum, December 2026.</figcaption></figure>
+</div>
+</article>
+</main>
+<section class="skills" id="skills">
+<div class="wrap">
+<h2>Skills I used in these projects</h2>
+<dl>
+<div><dt>Languages</dt><dd>Python, SQL</dd></div>
+<div><dt>Backend</dt><dd>FastAPI, Pydantic, REST APIs, background jobs</dd></div>
+<div><dt>Data</dt><dd>PostgreSQL, pgvector, DuckDB, pandas</dd></div>
+<div><dt>Applied AI</dt><dd>Gemini API, retrieval with citations, structured output, evaluation sets</dd></div>
+<div><dt>Testing and tools</dt><dd>pytest, Ruff, uv, Git, GitHub Actions, Docker</dd></div>
+<div><dt>Cloud</dt><dd>Terraform and BigQuery code, validated but not yet deployed</dd></div>
+</dl>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<h2>Get in touch</h2>
+<p>Message me <a href="https://www.linkedin.com/in/nikhilv8/">on LinkedIn</a>.</p>
+<p>Each project has a demo that runs on your own computer without an API key. The code, design decisions and known limits are on <a href="https://github.com/nikhil8v">my GitHub profile</a>.</p>
+</div>
+</footer>
+<script>
+const rows=[...document.querySelectorAll('.bill tbody tr')],verdict=document.getElementById('verdict');
+const rupees=n=>'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+function check(){
+  let over=0,under=0,missing=false;const names=[];
+  for(const row of rows){
+    const input=row.querySelector('input'),name=row.cells[0].textContent.replace(/ \d.*/,'');
+    const empty=input.value==='',diff=empty?0:(Number(input.value)-row.dataset.price)*row.dataset.qty;
+    const bad=empty||Math.abs(diff)>.004;
+    row.classList.toggle('bad',bad);
+    if(bad)names.push(name);
+    if(empty)missing=true;
+    if(diff>0)over+=diff;else under-=diff;
+  }
+  verdict.classList.toggle('bad',names.length>0);
+  if(!names.length){verdict.textContent='Cleared. Every price matches the order.';return}
+  const parts=[];
+  if(over)parts.push('extra cost '+rupees(over));
+  if(under>.004)parts.push('billed '+rupees(under)+' below the order');
+  if(missing)parts.push('a price is missing');
+  verdict.textContent='Send to a person. Check '+names.join(', ').toLowerCase()+': '+parts.join(', ')+'.';
+}
+rows.forEach(r=>r.querySelector('input').addEventListener('input',check));
+check();
+</script>
+</body>
+</html>
